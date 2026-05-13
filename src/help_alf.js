@@ -1,16 +1,15 @@
 function findSpaceship(map) {
+    var lines = map.split('\n');
 
-    if (map === "X") {
-        return [0, 0];
+    for (var i = 0; i < lines.length; i++) {
+        var x = lines[i].indexOf('X');
+        
+        if (x !== -1) {
+          
+            var y = lines.length - 1 - i;
+            return [x, y];
+        }
     }
-
-    if (map === ".X") {
-        return [1, 0];
-    }
-
-    if (map === "X\n.") {
-        return [0, 1];
-    }
-
+    
     return "Spaceship lost forever.";
 }
