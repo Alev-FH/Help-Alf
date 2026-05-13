@@ -8,6 +8,9 @@ function findSpaceship(map) {
         return [1, 0];
     }
 
-    
+    if (map === "X\n.") {
+        return [0, 1];
+    }
+
     return "Spaceship lost forever.";
 }

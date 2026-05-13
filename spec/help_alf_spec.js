@@ -14,6 +14,8 @@ describe('ALF', function() {
     it('sollte [0, 1] zurueckgeben, wenn das Raumschiff ein Feld nach oben verschoben ist (X\\n.)', function() {
         expect(findSpaceship("X\n.")).toEqual([0, 1]);
     });
+
+    
 });
 
 
