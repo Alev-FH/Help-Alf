@@ -6,6 +6,10 @@ describe('ALF', function() {
     it('sollte [0, 0] zurueckgeben, wenn das Raumschiff am Startpunkt (X) ist', function() {
         expect(findSpaceship("X")).toEqual([0, 0]);
     });
+
+    it('sollte [1, 0] zurueckgeben, wenn das Raumschiff ein Feld nach rechts verschoben ist (.X)', function() {
+        expect(findSpaceship(".X")).toEqual([1, 0]);
+    });
 });
 
 
