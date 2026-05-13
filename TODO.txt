@@ -1,0 +1,11 @@
+Help ALF - Todo List
+
+Input ohne "X" (z.B. "..."): Rückgabewert muss exakt "Spaceship lost forever." sein.
+
+Input "X" (Raumschiff ist genau am Startpunkt unten links): Rückgabewert muss [0, 0] sein.
+
+Input ".X" (Raumschiff ist 1 Feld nach rechts auf der x-Achse verschoben): Rückgabewert muss [1, 0] sein.
+
+Input "X\n." (Zwei Zeilen, Raumschiff ist 1 Feld nach oben auf der y-Achse verschoben): Rückgabewert muss [0, 1] sein.
+
+Input komplex (z.B. ".X..\n....\n...."): Finde die korrekten x- und y-Koordinaten, wobei unten links immer [0,0] ist.
