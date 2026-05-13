@@ -15,7 +15,16 @@ describe('ALF', function() {
         expect(findSpaceship("X\n.")).toEqual([0, 1]);
     });
 
-    
+    it('sollte die korrekten Koordinaten in einer komplexen Karte finden', function() {
+        var complexMap = "....\n....\n.X..\n....";
+        // . . . . (y=3)
+        // . . . . (y=2)
+        // . X . . (y=1) 
+        // . . . . (y=0)
+        expect(findSpaceship(complexMap)).toEqual([1, 1]);
+    });
+
+
 });
 
 
